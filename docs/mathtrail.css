@@ -1,4 +1,4 @@
-/* 数学知识地图 · 第二十二版
+/* 数学知识地图 · 第二十三版
    本文件与离线 HTML 中的 style 样式表内容相同。支持手机与桌面。
    教材内置了样式，编辑此文件后，替换 HTML 中 style 标签的内容即可应用。
    第 09–10 节包含分步推导和图例，[11] 为空间模型。搜索 [09] 可直接跳转。
@@ -2348,7 +2348,7 @@ main{grid-template-columns:minmax(0,1fr) 350px}
 @media(prefers-reduced-motion:reduce){#paper17 *{scroll-behavior:auto;transition:none!important}}
 
 
-/* [12] 第二十二版 · 从地图进入模型 · 串联机械臂与空间视图 */
+/* [12] 第二十三版 · 从地图进入模型 · 串联机械臂与空间视图 */
 #interactive .hint18,#interactive .jump18,#paper17 .route18,#paper17 .near18{display:flex;align-items:center;gap:6px 9px;flex-wrap:wrap;font-size:14px;line-height:1.5;text-align:left;margin:9px 0 12px}
 #interactive .hint18>b,#paper17 .route18 strong{color:#45635e;font-size:13px}
 #interactive .hint18 button,#interactive .jump18 button,#paper17 .near18 button,#paper17 .route18 button{font-size:13px;max-width:100%;white-space:normal;height:auto;line-height:1.5;color:#125c57;border-radius:5px;padding:5px 9px;border:1px solid #aec7bd;background:#f3faf6;margin:0}
@@ -2477,7 +2477,7 @@ main{grid-template-columns:minmax(0,1fr) 350px}
 
 
 
-/* [13] 第二十二版 · 跨章连续工作台 */
+/* [13] 第二十三版 · 跨章连续工作台 */
 #paper17 .lane19{margin:14px 0 6px}
 #paper17 .lane19 header,#paper17 .next19,#paper17 .carry19{display:flex;align-items:center;gap:9px;flex-wrap:wrap;background:none;position:static;padding:0;height:auto;color:var(--coal);border:none;box-shadow:none}
 #paper17 .lane19 header>b{font:700 23px/1.4 SimSun,serif}
@@ -2908,3 +2908,113 @@ main{grid-template-columns:minmax(0,1fr) 350px}
 @media(max-width:610px){
  #interactive .tools>.portal22{font-size:12px;padding:6px 7px}
 }
+
+/* 分支地图与影片对照 */
+#study22 .bar23,#study22 .path23,#study22 .result23{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding-bottom:15px;margin-bottom:20px;border-bottom:1px solid var(--border22)}
+#study22 .bar23>button{border-color:transparent;background:none;color:#38534f;font-size:15px}
+#study22 .bar23>[aria-pressed=true],#study22 .path23 .current23{background:#194e46;color:white}
+#study22 .bar23 .resume23{margin-left:auto;color:#126355;background:#e3eee6}
+#study22 .bar23>button:hover:not([aria-pressed=true]){border-color:#8db2a7}
+#study22 .atlas23{display:grid;grid-template-columns:minmax(330px,37fr) minmax(0,63fr);gap:clamp(24px,4vw,64px)}
+#study22 .atlas23>aside{align-self:start;position:sticky;top:72px;min-width:0}
+#study22 .hub23{position:relative;margin:8px 0 16px}
+#study22 .hub23 svg{display:block;width:100%;height:auto}
+#study22 .hub23 button{position:absolute;transform:translateY(-50%);background:#fffef9;min-height:42px;border:1px solid #c8d3cd;line-height:1.15;color:var(--hue);width:31.1%;display:flex;align-items:center;justify-content:space-between;font-weight:bold;padding:8px clamp(5px,.7vw,12px);font-size:clamp(14px,1.13vw,17px)}
+#study22 .hub23 button small{font-size:12px;font-weight:500}
+#study22 .hub23 button:hover{border-color:var(--hue)}
+#study22 .hub23 button[aria-pressed=true]{border-color:var(--hue);background:var(--hue);color:white}
+#study22 .tour23{margin:9px 0 12px}
+#study22 .tour23 button{width:100%;display:flex;align-items:center;gap:14px;text-align:left;border:0;border-top:1px solid var(--border22);border-radius:0;padding:9px 5px;background:none;font-size:15px}
+#study22 .tour23 button b{color:#986241;font:italic bold 17px Georgia,serif}
+#study22 .tour23 button span{margin-left:auto;color:var(--s22);font-size:13px}
+#study22 .tour23 button:hover,#study22 .tour23 button[aria-pressed=true]{background:#deeee4}
+#study22 .lead23{border-left:4px solid var(--hue);padding-left:14px;margin-bottom:17px}
+#study22 .lead23 h3{font-size:26px;color:var(--hue)}
+#study22 .lead23 p,#study22 .source23,#study22 .source23 p,#study22 .result23{font-size:14px;color:var(--dim22)}
+#study22 .atlas23 .sheets22{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+#study22 .tile23{padding:12px 14px 13px}
+#study22 .tile23 p{margin:5px 0 0}
+#study22 .preview22{overflow:hidden;width:100%;aspect-ratio:600/340}
+#study22 .preview22 svg{width:100%;height:auto;display:block}
+#study22 .source23{padding:13px 0 22px;line-height:1.8}
+#study22 .source23 h3{font-size:23px;margin-bottom:8px}
+#study22 .time23,#study22 .more23>div:last-child,#study22 .compare23{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+#study22 .time23 button{display:flex;align-items:center;gap:14px;text-align:left;font-size:16px;padding:13px;border-color:var(--border22)}
+#study22 .time23 button>*:not(b){font-size:14px;color:#526b65;font-variant-numeric:tabular-nums}
+#study22 .time23 button small{margin-left:auto}
+#study22 .more23{padding:14px 0;line-height:1.65;border-top:1px solid var(--border22)}
+#study22 .more23>div:last-child{margin-top:12px;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr))}
+#study22 .more23 button,#study22 .compare23 button{text-align:left;padding:12px 13px;font-weight:400;border-color:var(--border22)}
+#study22 .more23 span,#study22 .compare23 span{display:block;color:#49605d;margin-top:6px;overflow-wrap:anywhere}
+#study22 .compare23{margin:11px 0}
+#study22 .compare23 b,#study22 .path23 b{color:var(--s22)}
+#study22 .reveal23,#study22 .refs23{padding:12px 15px;border-radius:6px;background:#e8eee7;margin:10px 0 20px}
+#study22 .reveal23 p,#study22 .refs23 p{margin:8px 0;padding:0}
+#study22 .reveal23 p:first-of-type{font-weight:600}
+#study22 .reveal23 summary,#study22 .refs23 summary{font-size:15px;font-weight:bold;cursor:pointer;color:#0a6156}
+#study22 .refs23 code{overflow-wrap:anywhere;user-select:text;display:block;font-size:14px;color:#2a4764;white-space:normal}
+#study22 .path23{margin:14px 0 0}
+#study22 .path23 button{font-size:13px}
+#study22 .tag22{width:100%}
+#study22 .deck23 .stepsfoot22 button{min-width:0}
+#study22 .deck23 .theory22{max-width:100%}
+#study22 .deck23 .var22 label{line-height:1.35}
+#study22 .deck23 .mini22{vertical-align:middle;max-width:100%;overflow:auto hidden}
+#study22 .deck23 .chart22{background:linear-gradient(90deg,#fcfcf8,#fffefa)}
+@media(max-width:1130px){
+ #study22 .hub23 button{font-size:13px;min-height:37px}
+ #study22 .time23{grid-template-columns:1fr}
+}
+@media(max-height:760px){#study22 .atlas23>aside{position:static}}
+@media(max-width:925px){
+ #study22 .atlas23{display:block}
+ #study22 .atlas23>aside{position:static;margin:0 auto 16px;max-width:490px}
+ #study22 .atlas23>aside>.label22,#study22 .routeBox23{display:none}
+ #study22 .hub23 button{font-size:clamp(13px,3.65vw,16px)}
+ #study22 .atlas23 .sheets22{gap:12px}
+ #study22 .hub23{margin:0}
+ #study22 .lead23 h3{font-size:22px}
+ #study22 .bar23{gap:3px;margin-bottom:12px;padding-bottom:9px}
+ #study22 .bar23>button{font-size:14px;padding:6px 9px}
+}
+@media(max-width:610px){
+ #study22 .bar23{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px}
+ #study22 .bar23>button{font-size:13px;padding:5px 0}
+ #study22 .bar23 .resume23{grid-column:1/-1;justify-self:stretch;margin-left:0}
+ #study22 .hub23 button{min-height:34px;padding:6px 5px}
+ #study22 .hub23 button small{font-size:11px}
+ #study22 .lead23 p{line-height:1.6;margin-top:5px}
+ #study22 .atlas23 .sheets22,#study22 .main23 .sheets22{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ #study22 .lead23{margin-bottom:12px}
+ #study22 .tile23{padding:9px;gap:2px}
+ #study22 .tile23 strong{font-size:16px;line-height:1.45}
+ #study22 .tile23 p{font-size:13px;line-height:1.5}
+ #study22 .tile23 .tag22{font-size:11px;letter-spacing:0;flex-wrap:wrap}
+ #study22 .time23 button{font-size:14px;gap:8px;padding:10px}
+ #study22 .time23 button small{display:none}
+ #study22 .path23{gap:6px;padding-bottom:8px}
+ #study22 .path23 b{display:none}
+ #study22 .path23 button{padding:3px 6px;min-height:30px}
+ #study22 .deck23 .steps22{grid-template-columns:repeat(4,minmax(0,1fr))}
+ #study22 .deck23 .steps22 small{display:none}
+ #study22 .deck23 .topic22 h2{font-size:22px}
+ #study22 .deck23 .topic22>div{margin-left:auto}
+ #study22 .deck23 .stepsfoot22 button{font-size:13px;padding:7px}
+ #study22 .deck23 .stats22 strong{overflow-wrap:anywhere}
+ #study22 .where22{font-size:12px;letter-spacing:0}
+ #study22 .compare23 button{padding:9px 7px;font-size:13px}
+}
+@media(max-width:360px){#study22 .hub23 button small,#study22 .mark22{display:none}#study22 .hub23 button{justify-content:center;font-size:12px}#study22 .tile23 strong{font-size:14px}}
+
+#fallback .static23 details{padding:8px 0;border-top:1px solid #d8e1db}
+#fallback .static23 details>div>svg{display:block;width:min(100%,620px);margin:12px auto;background:#fffefa}
+#fallback .static23 details>div{max-width:830px;margin:auto}
+#fallback .static23 .sme23,#fallback .static23 p{overflow:auto}
+#study22 .atlas23>aside{background:none;border:0;overflow:visible;padding:0;box-shadow:none}
+#study22 .hub23 button small{color:inherit}
+#study22 p.scope23{font-weight:500;padding:0 0 8px;margin-bottom:8px;border-bottom:1px dashed #bacbc1;color:#165c54}
+#study22 .steps22 button:focus-visible{outline-offset:-3px}
+#study22 .bar23>button[aria-pressed=true]:hover{color:white}
+#study22 .note22:empty{display:none}
+#study22 .more23 button:hover{border-color:#488272}
+@media(max-width:610px){#study22 p.scope23{font-size:14px}}

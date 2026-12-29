@@ -4,7 +4,37 @@
 
 从数数、运算和作图，到分析、代数、几何、计算机与机器人学。沿着图里的连线找到前置知识，用同一个可调模型检验新的想法。
 
-**第 22 版**包含 444 章、1,717 节和 8,682 个图解步骤。每一节都能进入至少一个连续工作台。301 个工作台共设 1,351 个阶段，同一幅图可以在几条路线里承担不同的任务。
+**第 23 版**包含 444 章、1,717 节和 8,682 个图解步骤。每一节都能进入至少一个连续工作台。301 个工作台共设 1,351 个阶段，同一幅图可以在几条路线里承担不同的任务。
+
+## 分支地图与低维实验
+
+[分支地图](https://ochisakura-2002.github.io/mathtrail/#branches) 提供 60 个实验、88 条说明分支如何相连的线索，连接正文 105 章中的 200 个小节。电脑点「分支地图」，手机阅读页点「分支」。在搜索框输入 B 编号、概念、节号或片段时间。每个实验可以在「通俗理解、专业表述、模型推演、动手验证」之间切换。先拖动图形，再用两组预设对照，最后推测结果并展开答案。
+
+选「影片对照」可按 [学者的只言片语《数学地图：数学全分支（26重制）》](https://www.bilibili.com/video/BV1dVaa6vEXS/) 的画面和字幕查找主题。时间标注在对应片段附近。按学习目的拆分、合并部分标签，补充了联结分支的例子。分区用于导航。这 60 项包括数学分支、重要概念、定理和应用示例。图形和说明独立制作，所有实验保留在本地，资料地址作为文本列在各实验下方。
+
+| 方向 | 点题名直接实验 |
+| --- | --- |
+| 起源与数系 | [计数与自然数](https://ochisakura-2002.github.io/mathtrail/#B01) · [算术与整数](https://ochisakura-2002.github.io/mathtrail/#B02) · [有理数与分数](https://ochisakura-2002.github.io/mathtrail/#B03) · [实数与无理数](https://ochisakura-2002.github.io/mathtrail/#B04) · [圆周率与多边形](https://ochisakura-2002.github.io/mathtrail/#B05) · [自然常数与指数增长](https://ochisakura-2002.github.io/mathtrail/#B06) · [数学符号与方程](https://ochisakura-2002.github.io/mathtrail/#B07) · [基数与无穷](https://ochisakura-2002.github.io/mathtrail/#B08) |
+| 结构与代数 | [数论](https://ochisakura-2002.github.io/mathtrail/#B09) · [组合数学](https://ochisakura-2002.github.io/mathtrail/#B10) · [分拆理论](https://ochisakura-2002.github.io/mathtrail/#B11) · [图论与树](https://ochisakura-2002.github.io/mathtrail/#B12) · [序理论](https://ochisakura-2002.github.io/mathtrail/#B13) · [抽象代数与方程](https://ochisakura-2002.github.io/mathtrail/#B14) · [群论与置换](https://ochisakura-2002.github.io/mathtrail/#B15) · [线性代数](https://ochisakura-2002.github.io/mathtrail/#B16) |
+| 空间与形状 | [几何学](https://ochisakura-2002.github.io/mathtrail/#B17) · [三角学](https://ochisakura-2002.github.io/mathtrail/#B18) · [拓扑学](https://ochisakura-2002.github.io/mathtrail/#B19) · [曲面、亏格与欧拉示性数](https://ochisakura-2002.github.io/mathtrail/#B20) · [测度论](https://ochisakura-2002.github.io/mathtrail/#B21) · [微分几何](https://ochisakura-2002.github.io/mathtrail/#B22) · [分形几何](https://ochisakura-2002.github.io/mathtrail/#B23) |
+| 变化与分析 | [微分与斜率](https://ochisakura-2002.github.io/mathtrail/#B24) · [积分与累计](https://ochisakura-2002.github.io/mathtrail/#B25) · [微积分基本定理](https://ochisakura-2002.github.io/mathtrail/#B26) · [微分方程](https://ochisakura-2002.github.io/mathtrail/#B27) · [向量微积分](https://ochisakura-2002.github.io/mathtrail/#B28) · [动力系统](https://ochisakura-2002.github.io/mathtrail/#B29) · [混沌理论](https://ochisakura-2002.github.io/mathtrail/#B30) · [复分析](https://ochisakura-2002.github.io/mathtrail/#B31) |
+| 复数与物理 | [复数](https://ochisakura-2002.github.io/mathtrail/#B32) · [欧拉公式与欧拉恒等式](https://ochisakura-2002.github.io/mathtrail/#B33) · [四元数](https://ochisakura-2002.github.io/mathtrail/#B34) · [八元数](https://ochisakura-2002.github.io/mathtrail/#B35) · [复势与圆柱绕流](https://ochisakura-2002.github.io/mathtrail/#B36) · [流体动力学](https://ochisakura-2002.github.io/mathtrail/#B37) · [数学物理与理论物理](https://ochisakura-2002.github.io/mathtrail/#B38) |
+| 建模与决策 | [数学化学](https://ochisakura-2002.github.io/mathtrail/#B39) · [生物数学](https://ochisakura-2002.github.io/mathtrail/#B40) · [工程学与控制理论](https://ochisakura-2002.github.io/mathtrail/#B41) · [数值分析](https://ochisakura-2002.github.io/mathtrail/#B42) · [蒙特卡洛估计](https://ochisakura-2002.github.io/mathtrail/#B43) · [博弈论](https://ochisakura-2002.github.io/mathtrail/#B44) · [数学经济学](https://ochisakura-2002.github.io/mathtrail/#B45) · [概率论与贝叶斯公式](https://ochisakura-2002.github.io/mathtrail/#B46) · [统计学](https://ochisakura-2002.github.io/mathtrail/#B47) · [金融数学](https://ochisakura-2002.github.io/mathtrail/#B48) · [优化](https://ochisakura-2002.github.io/mathtrail/#B49) |
+| 计算与学习 | [计算机科学与算法](https://ochisakura-2002.github.io/mathtrail/#B50) · [计算理论与图灵机](https://ochisakura-2002.github.io/mathtrail/#B51) · [计算复杂性理论](https://ochisakura-2002.github.io/mathtrail/#B52) · [机器学习](https://ochisakura-2002.github.io/mathtrail/#B53) · [神经网络与非线性分类](https://ochisakura-2002.github.io/mathtrail/#B54) · [密码学与公钥通信](https://ochisakura-2002.github.io/mathtrail/#B55) |
+| 数学基础 | [数学基础与公理系统](https://ochisakura-2002.github.io/mathtrail/#B56) · [数理逻辑](https://ochisakura-2002.github.io/mathtrail/#B57) · [集合论](https://ochisakura-2002.github.io/mathtrail/#B58) · [范畴论](https://ochisakura-2002.github.io/mathtrail/#B59) · [哥德尔不完备定理](https://ochisakura-2002.github.io/mathtrail/#B60) |
+
+### 从同一个问题穿过不同分支
+
+- [三种方法估计 π](https://ochisakura-2002.github.io/mathtrail/#trail1)　对比内外接多边形、矩形积分与随机投点，区分确定的界和重复实验的波动。
+- [从复数到绕流](https://ochisakura-2002.github.io/mathtrail/#trail2)　把旋转写成复指数，再用复势画出绕过圆柱的流线。对比两块平板间的黏性流动。
+- [一个孔怎么数](https://ochisakura-2002.github.io/mathtrail/#trail3)　观察扭转、网格细分和开孔对边界与欧拉示性数的影响。
+- [误差怎样放大](https://ochisakura-2002.github.io/mathtrail/#trail4)　从斜率、方程和增长规律走到初值敏感性。
+- [机器怎样分类](https://ochisakura-2002.github.io/mathtrail/#trail5)　从线性映射、约束和分类边界走到双单元神经网络。
+- [能证明，能计算？](https://ochisakura-2002.github.io/mathtrail/#trail6)　分别讨论证明、可计算性和计算所需资源。
+
+### 读图时注意什么
+
+把小模型的结论推广出去之前，先检查假设。比如有限次搜索没有找到证明，与形式理论中的不可证性有区别，参见 [Stanford Encyclopedia of Philosophy 的哥德尔不完备定理条目](https://plato.stanford.edu/entries/goedel-incompleteness/index.html)。比较枚举和核验的工作量也无法解决 [Clay Mathematics Institute 的 P 与 NP 问题](https://www.claymath.org/millennium/p-vs-np/)。复势实验可对照 [NJIT 复变函数讲义的圆柱绕流例题](https://web.njit.edu/~matveev/Courses/M756_F13/Conformal.pdf#page=99)，微积分实验可对照 [OpenStax 的微积分基本定理](https://openstax.org/books/calculus-volume-1/pages/5-3-the-fundamental-theorem-of-calculus)。
 
 ## 从哪里开始
 
@@ -14,7 +44,7 @@
 
 ## 数学探究
 
-新版加了 16 个互动专题，分成 64 站，分别接入原来 59 章里的 81 个小节。桌面点「数学探究」，手机点阅读页底部的「探究」。也可以从相关正文进入，或在专题目录里搜节号、关键词和 M 编号。
+第 22 版的 16 个进阶互动专题，分成 64 站，分别接入原来 59 章里的 81 个小节。在分支地图点「进阶探究」。也可以从相关正文进入，或在专题目录里搜节号、关键词和 M 编号。
 
 | 分支 | 可以操作的四个专题 |
 | --- | --- |
@@ -56,13 +86,13 @@
 
 ## 本机进度
 
-- 支持存储时，数学探究的参数、站点和固定对照，以及原工作台的参数、播放位置、视角、实验记录和最近阅读位置都留在本机。点击工作台上方的保存状态，可以暂停自动保存或清除全部进度。「恢复默认」只影响当前工作台。
+- 支持存储时，分支实验和数学探究的参数、站点和固定对照，以及原工作台的参数、播放位置、视角、实验记录和最近阅读位置都留在本机。点击工作台上方的保存状态，可以暂停自动保存或清除全部进度。「恢复默认」只影响当前工作台。
 - 网页没有账号系统、分析脚本或进度上传功能。访问在线版时，页面由 GitHub Pages 提供。不同浏览器、不同设备、本地文件、在线版与安卓应用之间不会同步。
 - 私密浏览、禁用存储、换文件路径或清除浏览数据都可能影响续学。页面显示「仅本次有效」时，请先检查浏览器设置。
 
 ## 网页源码
 
-[docs/index.html](docs/index.html) 是可直接使用的单文件网页，内含正文、数学字体、图解和交互脚本。下载时请使用文件页面的下载按钮，将文件保存在固定位置并用现代浏览器打开。部分聊天应用的文件预览会限制脚本，此时可以直接使用上方的在线地址。
+[docs/index.html](docs/index.html) 是可直接使用的单文件网页，内含正文、数学字体、图解和交互脚本。下载时请使用文件页面的下载按钮，将文件保存在固定位置并用现代浏览器打开。部分聊天应用的文件预览会限制脚本。兼容阅读可以展开 60 个实验的文字与初始图形，操作参数时请用浏览器直接打开。
 
 [docs/mathtrail.css](docs/mathtrail.css) 与页面内嵌样式一致。修改样式时需要同步替换 HTML 的 style 内容。无需外部资源、依赖安装或本地服务器。发布分支为 main，Pages 目录为 docs。
 
