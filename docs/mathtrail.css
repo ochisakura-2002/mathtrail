@@ -1,4 +1,4 @@
-/* 数学知识地图 · 第二十四版
+/* 数学知识地图 · 第二十五版
    本文件与离线 HTML 中的 style 样式表内容相同。支持手机与桌面。
    教材内置了样式，编辑此文件后，替换 HTML 中 style 标签的内容即可应用。
    第 09–10 节包含分步推导和图例，[11] 为空间模型。搜索 [09] 可直接跳转。
@@ -2348,7 +2348,7 @@ main{grid-template-columns:minmax(0,1fr) 350px}
 @media(prefers-reduced-motion:reduce){#paper17 *{scroll-behavior:auto;transition:none!important}}
 
 
-/* [12] 第二十四版 · 从地图进入模型 · 串联机械臂与空间视图 */
+/* [12] 第二十五版 · 从地图进入模型 · 串联机械臂与空间视图 */
 #interactive .hint18,#interactive .jump18,#paper17 .route18,#paper17 .near18{display:flex;align-items:center;gap:6px 9px;flex-wrap:wrap;font-size:14px;line-height:1.5;text-align:left;margin:9px 0 12px}
 #interactive .hint18>b,#paper17 .route18 strong{color:#45635e;font-size:13px}
 #interactive .hint18 button,#interactive .jump18 button,#paper17 .near18 button,#paper17 .route18 button{font-size:13px;max-width:100%;white-space:normal;height:auto;line-height:1.5;color:#125c57;border-radius:5px;padding:5px 9px;border:1px solid #aec7bd;background:#f3faf6;margin:0}
@@ -2477,7 +2477,7 @@ main{grid-template-columns:minmax(0,1fr) 350px}
 
 
 
-/* [13] 第二十四版 · 跨章连续工作台 */
+/* [13] 第二十五版 · 跨章连续工作台 */
 #paper17 .lane19{margin:14px 0 6px}
 #paper17 .lane19 header,#paper17 .next19,#paper17 .carry19{display:flex;align-items:center;gap:9px;flex-wrap:wrap;background:none;position:static;padding:0;height:auto;color:var(--coal);border:none;box-shadow:none}
 #paper17 .lane19 header>b{font:700 23px/1.4 SimSun,serif}
@@ -3229,3 +3229,152 @@ main{grid-template-columns:minmax(0,1fr) 350px}
  #interactive .tools .glass{left:6px}
 }
 @media(max-width:335px){#interactive header .brand span{display:none}}
+
+/* 从导读到数学语言 · 25 */
+#reader #overview{padding-bottom:20px;border:0}
+#reader #overview .meta{margin-bottom:6px}
+#reader #overview h1{margin:0}
+#reader #overview .lead{margin-top:17px;color:#173440}
+#reader #overview .use{margin-top:5px}
+#reader .tools25{margin-top:15px}
+#reader .tray25{display:flex;align-items:stretch;border-block:1px solid #dce6e3;padding:4px 0;gap:7px}
+#reader .tray25 button{background:none;border:0;padding:6px 10px;min-height:34px;border-radius:5px;display:flex;align-items:center;justify-content:center;gap:7px;font-weight:500;font-size:14px;color:#34585a;line-height:1.3;white-space:nowrap;flex:1}
+#reader .tray25 button svg{color:#27766b}
+#reader .tray25 button span{font-size:16px;line-height:1;color:#668283;transform:translateY(-2px)}
+#reader .tray25 button[aria-expanded=true] span{transform:translateY(2px) rotate(180deg)}
+#reader .tray25 button:hover,#reader .tray25 button[aria-expanded=true]{background:#eaf4ef;color:#095b51}
+#reader .drawer25{padding:11px 0 14px;border-bottom:1px solid #dae8e5}
+#reader .drawer25>*:first-child{margin-top:0}
+#reader .drawer25>*:last-child{margin-bottom:0}
+#reader .drawer25>.direct13{background:none;padding:0;border:0}
+#reader .drawer25>.hint18{line-height:1.65}
+#reader .drawer25[hidden],#math25 [hidden]{display:none!important}
+#reader #math25{padding:20px 0 20px;border-top:1px solid #dbe7e3}
+#math25 .topic25{display:block;padding:0;margin:0;border:0;background:none;position:static;line-height:1.5;height:auto}
+#math25 .eyebrow25{display:flex;align-items:center;gap:8px;letter-spacing:.08em;font-size:13px;font-weight:650;color:#086e61}
+#math25 .eyebrow25:before{content:"";display:inline-block;background:#bf6639;width:18px;height:2px}
+#math25 .topic25 h2{font-size:23px;margin:6px 0;line-height:1.38;letter-spacing:.012em}
+#math25 .case25{margin:6px 0 0}
+#math25 .in25{display:inline-block;vertical-align:middle;max-width:100%;overflow-x:auto;overflow-y:hidden;line-height:1.65;padding:2px 1px;scrollbar-width:thin}
+#math25 .in25 .katex{font-size:1.09em;color:#143e46}
+#math25 .map25{margin:18px 0 20px;padding:12px 17px 11px;background:#f1f7f5;border-radius:10px;color:#264b49}
+#math25 .legend25,#math25 .legend25 div,#math25 .test25>div:first-child{display:flex;gap:8px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+#math25 .legend25 b,#math25 .tag25,#math25 .test25 b{font-size:14px;color:#0e6258;font-weight:650;letter-spacing:.04em}
+#math25 .legend25 div{gap:0;padding:2px;border:1px solid #d4e6df;border-radius:6px}
+#math25 .legend25 button{font-size:13px;font-weight:500;background:transparent;padding:3px 11px;min-height:28px;color:#456562;line-height:1.4;border:none;border-radius:4px}
+#math25 .legend25 button[aria-pressed=true]{background:#116e62;color:white}
+#math25 .pairs25{display:flex;padding:10px 0 8px;gap:9px;align-items:stretch}
+#math25 button.pair25{flex:1;position:relative;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;border:1px solid #d4e4e0;background:#fff;border-radius:7px;padding:8px 6px;min-width:0;line-height:1.6;font-size:14px;font-weight:500;color:#21434a;gap:5px 9px}
+#math25 .pair25>span:first-child,#math25 .pair25>span:last-child{max-width:100%;overflow-x:auto;overflow-y:hidden;padding:2px 0;scrollbar-width:thin}
+#math25 .pair25>span:last-child{color:#0c6459;font-size:16px}
+#math25 .pair25 .arrow25{font-size:15px;color:#8da29f}
+#math25 .pair25:hover,#math25 .pair25[aria-pressed=true]{border-color:#27796d;box-shadow:0 0 0 1px #27796d inset;color:#0d5b54}
+#math25 .lit25{background:#ffe2ad;color:#773711;border-radius:2px;box-shadow:0 0 0 1px #ffe2ad}
+#math25 .pair25.veil25>[aria-hidden=true]:not(.arrow25){background:#e6efec;color:transparent;min-width:44px;min-height:27px;border-radius:4px;position:relative}
+#math25 .pair25.veil25>[aria-hidden=true]:not(.arrow25)>*{visibility:hidden}
+#math25 .pair25.veil25>[aria-hidden=true]:not(.arrow25)::after{content:"?";font-weight:650;position:absolute;inset:0;display:grid;place-items:center;color:#196f62}
+#math25 .hint25,#math25 .test25 small,#math25 .test25 span{display:block;color:#506c6b;font-size:12px;line-height:1.65}
+#math25 .tag25{margin:0 0 4px}
+#math25 .rule25 p{margin:0}
+#math25 .display25,#math25 .example25,.plain25 .eq25{font-size:19px;line-height:1.5;max-width:100%;margin:11px 0 13px;padding:15px 6px;background:#fcf8ee;color:#24383d;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin;border-left:3px solid #ba754b;border-radius:0 6px 6px 0}
+#math25 .display25 .katex-display{margin:0;display:block;width:max-content;min-width:100%;text-align:center}
+#math25 .display25 .katex-html{display:inline-block;white-space:nowrap}
+#math25 .display25.pan25{background:linear-gradient(90deg,#fcf8ee 96%,#f2e6ce)}
+#math25 .rule25,#math25 .test25{margin:16px 0 19px}
+#math25 details{margin:0;background:none;border-radius:0;padding:0;border-top:1px solid #dce7e3}
+#math25 summary{position:relative;display:flex;gap:13px;align-items:baseline;font-size:15px;color:#1b514d;font-weight:650;padding:13px 22px 13px 0;list-style:none;line-height:1.6}
+#math25 summary::-webkit-details-marker{display:none}
+#math25 summary::after{content:"＋";font-size:18px;font-weight:400;position:absolute;right:2px;top:9px;color:#327567}
+#math25 details[open]>summary::after{content:"−"}
+#math25 .ask25 summary b{color:#934c26;white-space:nowrap}
+#math25 summary span{font-weight:450;color:#305057}
+#math25 .ask25 p,#math25 .each25>div{padding:2px 0 14px;margin:0}
+#math25 .each25 label{display:flex;align-items:center;gap:15px;font-size:14px;color:#45605f}
+#math25 select{font:inherit;flex:1;min-width:0;padding:7px 8px;border-radius:6px;background:#fff;border:1px solid #c5d9d4}
+#math25 .item25 .prompt25{font-weight:bold}
+#math25 .answer25{border:0;margin-top:12px;padding:0 14px 1px;background:#f3f7f5;border-radius:7px}
+#math25 .answer25 p{margin-top:0}
+#math25 .answer25 button{margin-bottom:12px;font-size:14px}
+#math25 .mode7{margin:5px 0 0;border-top:1px solid #dce7e3;padding-top:12px}
+#math25 .test25{padding:16px 18px 13px;border:1px solid #d8e4df;border-radius:9px}
+#math25 .test25 svg{display:block;width:100%;max-width:625px;margin:8px auto}
+#math25 .control25{display:flex;gap:22px;color:#325857;font-size:14px}
+#math25 .control25 label{flex:1;min-width:0;line-height:1.7}
+#math25 .control25 output{float:right;font-weight:bold;font-variant-numeric:tabular-nums;color:#9d4c1f}
+#math25 .control25 input{display:block;accent-color:#096f63;width:100%;height:27px;margin:2px 0}
+#math25 .test25 p{font-size:14px;margin:5px 0 0}
+#math25 .test25 small{margin-top:4px}
+#math25 button:focus-visible,#math25 summary:focus-visible,#reader .tray25 button:focus-visible{outline:2px solid #b05625;outline-offset:2px}
+.plain25 math{max-width:100%;overflow:auto}
+@media(max-width:1050px){
+ #reader .tray25{gap:1px}
+ #reader .tray25 button{padding:5px 3px;gap:5px;font-size:13px}
+ #math25 .pairs25{gap:6px}
+}
+@media(max-width:680px){
+ #reader .tray25 button svg{display:none}
+ #reader #overview .lead{font-size:16px;margin-top:13px}
+ #reader #overview .use{font-size:14px}
+ #reader .tools25{margin-top:11px}
+ #reader .tray25 button{font-size:12px;gap:3px;padding:3px 0;min-height:32px}
+ #reader #overview{padding-bottom:16px}
+ #reader #math25{padding-top:16px}
+ #math25 .topic25 h2{font-size:21px}
+ #math25 .pairs25{flex-direction:column;gap:0;padding:9px 0 5px}
+ #math25 button.pair25{display:grid;grid-template-columns:1fr 24px 1fr;gap:3px;justify-items:center;padding:6px 3px;min-height:43px;border:0;border-top:1px solid #d5e5df;border-radius:0;background:none}
+ #math25 .pair25>span:last-child{font-size:15px}
+ #math25 .pair25[aria-pressed=true]{background:#fff;border-radius:6px}
+ #math25 .map25{padding:10px 12px;margin:14px 0}
+ #math25 .legend25 button{font-size:12px;padding:3px 8px;min-height:30px}
+ #math25 .display25{font-size:16px}
+ #math25 summary{font-size:14px;gap:9px}
+ #math25 .test25{padding:11px 12px}
+ #math25 .control25{gap:14px;font-size:13px}
+ #math25 .hint25{font-size:12px}
+}
+@media(max-width:385px){
+ #reader .tray25 button{font-size:12px;letter-spacing:-.03em}
+ #reader .tray25 button span{font-size:12px}
+ #math25 .legend25 button{padding-inline:6px}
+ #math25 .legend25 b{font-size:13px}
+ #math25 .test25>div:first-child{gap:2px}
+}
+@media print{
+ #reader .tools25,#math25 .hint25,#math25 .legend25 div{display:none}
+ #math25 .rule25,#math25 .test25,#math25 .map25{break-inside:avoid}
+}
+
+#intro .study{display:flex;gap:5px;flex-wrap:wrap}
+#intro .study button{font-size:13px;line-height:1.4;padding:8px;white-space:nowrap}
+#intro .study .primary{flex:1}
+#intro .extra25{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:relative;padding-top:8px;align-items:start}
+#intro .extra25 [data-extra25][hidden]{display:none}
+#intro .extra25>button{cursor:pointer;border:0;grid-row:1;font-size:13px;line-height:1.6;min-height:34px;padding:6px;color:#325554;text-align:center;list-style:none;background:#f3f7f5;border-radius:5px}
+#intro .extra25>button::after{content:"　⌄";color:#597a76}
+#intro .extra25>button[aria-expanded=true]{background:#dceee9;color:#14534e}
+#intro .extra25>button[aria-expanded=true]::after{content:"　⌃"}
+#intro .extra25>[data-extra25]{grid-column:1 / -1;grid-row:2}
+
+#intro .extra25>[data-extra25]>*:first-child{margin-top:0}
+#intro .extra25>[data-extra25]>*:last-child{margin-bottom:0}
+@media(max-width:1180px){
+ #intro .study button{font-size:12px;padding:8px 6px}
+}
+#math25 .slim25{display:none}
+@media(max-width:520px){#math25 .wide25{display:none}#math25 .slim25{display:block}}
+
+#reading .deeper25{font-size:15.5px;line-height:1.95;max-width:100%;margin:19px 0;padding:15px 0;border-block:1px solid #d7e4e1}
+#reading .deeper25 h4{font-size:16px;margin:0 0 4px;color:#0e6156;font-weight:650}
+#reading .deeper25 .in25{display:inline-block;vertical-align:middle;max-width:100%;overflow-x:auto;overflow-y:hidden;line-height:1.6}
+#reading .deeper25 .katex{font-size:1.09em}
+#reading .deeper25 .example25{max-width:100%;margin:9px 0;padding:13px 8px;overflow-x:auto;background:#fcf8ef;border-left:3px solid #be7643;font-size:18px;color:#213d45;scrollbar-width:thin}
+#reading .deeper25 .katex-display{margin:0;width:max-content;min-width:100%}
+#math25 .answer25 .deeper25{border:none;font-size:15px;padding:0;margin-top:5px}
+#math25 .answer25 .example25{font-size:16px}
+@media(max-width:610px){#reading .deeper25 .example25,#math25 .answer25 .example25{font-size:15px}#reading .deeper25 .example25 .katex{font-size:1.02em}}
+
+@media(max-width:520px){
+ #fallback details.plain25 .eq25{font-size:14px;padding:12px 4px;letter-spacing:0;max-width:100%;overflow-x:auto}
+ #fallback .plain25 .eq25 math{font-size:1em}
+ #fallback .plain25 .eq25 .katex{font-size:1em}
+}
