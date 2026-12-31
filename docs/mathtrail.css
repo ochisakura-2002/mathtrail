@@ -1,4 +1,4 @@
-/* 数学知识地图 · 第二十六版
+/* 数学知识地图 · 第二十七版
    本文件与离线 HTML 中的 style 样式表内容相同。支持手机与桌面。
    教材内置了样式，编辑此文件后，替换 HTML 中 style 标签的内容即可应用。
    第 09–10 节包含分步推导和图例，[11] 为空间模型。搜索 [09] 可直接跳转。
@@ -2348,7 +2348,7 @@ main{grid-template-columns:minmax(0,1fr) 350px}
 @media(prefers-reduced-motion:reduce){#paper17 *{scroll-behavior:auto;transition:none!important}}
 
 
-/* [12] 第二十六版 · 从地图进入模型 · 串联机械臂与空间视图 */
+/* [12] 第二十七版 · 从地图进入模型 · 串联机械臂与空间视图 */
 #interactive .hint18,#interactive .jump18,#paper17 .route18,#paper17 .near18{display:flex;align-items:center;gap:6px 9px;flex-wrap:wrap;font-size:14px;line-height:1.5;text-align:left;margin:9px 0 12px}
 #interactive .hint18>b,#paper17 .route18 strong{color:#45635e;font-size:13px}
 #interactive .hint18 button,#interactive .jump18 button,#paper17 .near18 button,#paper17 .route18 button{font-size:13px;max-width:100%;white-space:normal;height:auto;line-height:1.5;color:#125c57;border-radius:5px;padding:5px 9px;border:1px solid #aec7bd;background:#f3faf6;margin:0}
@@ -2477,7 +2477,7 @@ main{grid-template-columns:minmax(0,1fr) 350px}
 
 
 
-/* [13] 第二十六版 · 跨章连续工作台 */
+/* [13] 第二十七版 · 跨章连续工作台 */
 #paper17 .lane19{margin:14px 0 6px}
 #paper17 .lane19 header,#paper17 .next19,#paper17 .carry19{display:flex;align-items:center;gap:9px;flex-wrap:wrap;background:none;position:static;padding:0;height:auto;color:var(--coal);border:none;box-shadow:none}
 #paper17 .lane19 header>b{font:700 23px/1.4 SimSun,serif}
@@ -3460,3 +3460,41 @@ main{grid-template-columns:minmax(0,1fr) 350px}
 #reading .head26 button[data-form26]:hover{background:#eef8f5}
 #texview .katex-display{min-width:max-content}
 @media(max-width:360px){#reading .head26>span{display:flex;align-items:center;flex-direction:column;gap:4px}#reading .head26 button[data-form26]{margin-left:0}}
+/* 数径 27 · 泛函分析与微分流形 */
+#reading .way27{background:#f1f7f5;border:1px solid #c7dfd9;border-radius:10px;padding:15px 16px 14px;margin:15px 0 22px}
+#reading .scale27{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;color:#125d56;font-size:15px}
+#reading .scale27 button{border:0;background:none;color:#08645a;font-size:14px;min-height:33px;padding:0 3px}
+#reading .stops27{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:10px}
+#reading .stops27 button,#reading .gateway27,#reading .try27{background:#fff;color:#26434c;text-align:left;border:1px solid #bcd6d0;border-radius:6px;padding:9px 11px;font-size:14px;line-height:1.55;min-height:42px}
+#reading .stops27 button small{display:block;font-size:12px;opacity:.82;color:inherit;font-variant-numeric:tabular-nums}
+#reading .stops27 [aria-current=step],#reading .try27{color:white;background:#096e62;border-color:#096e62}
+#reading .try27{margin:5px 0 14px}
+#reading .gateway27{margin:6px 0 12px;background:#f0f7f6;color:#0a6257}
+#degree11 .group11{flex-wrap:wrap}
+#degree11 .group11 button[data-filter11="3"]{font-weight:650}
+#degree11 .group11 button[aria-pressed="true"]{background:#086e62;color:#fff}
+#reading .way27 button:hover,#reading .gateway27:hover{border-color:#087566;box-shadow:0 1px 5px #0a564422}
+#fallback .p27 .drawing{max-width:560px;margin:12px auto}
+#fallback .p27 .drawing svg{width:100%;height:auto}
+#fallback .p27 .fbmath{max-width:100%;overflow-x:auto}
+#fallback .p27 .katex-display{min-width:max-content}
+#reading .thesis27 .mark7{line-height:1.9}
+@media(max-width:650px){
+ #reading .way27{padding:10px}
+ #reading .stops27{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+ #reading .stops27 button{display:flex;align-items:center;gap:6px;font-size:13px;padding:8px 7px}
+ #reading .stops27 button small{font-size:11px}
+ #reading .scale27{font-size:14px}
+ #reading .scale27 button{font-size:13px}
+ #reading .gateway27{font-size:13px}
+}
+#reading .flow13 .observe27{font-size:15px;line-height:1.7;margin:7px 0 10px;color:#294953}
+#reading .flow13 .observe27 b{color:#0a675c;margin-right:9px}
+#reading .flow13 .toLab17 small{white-space:nowrap}
+#reading .flow13:has(.observe27) .visual13 svg{max-height:none}
+#reading .flow13:has(.observe27) .keys15 button{font-size:13px}
+@media(max-width:480px){#reading .flow13 .observe27{font-size:14px}#reading .flow13:has(.observe27) .visual13{margin:0 -5px}}
+#reading details.example27{margin:12px 0;border:1px solid #dce6e6;border-radius:7px;padding:0 12px;background:#fbfcfc}
+#reading details.example27>summary{color:#215866;padding:11px 0;font-weight:600;font-size:14px;cursor:pointer}
+#reading .example27 .mathfig{margin-top:0}
+#reading .example27 .eqbar{overflow:auto}
