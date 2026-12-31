@@ -1,4 +1,4 @@
-/* 数学知识地图 · 第二十三版
+/* 数学知识地图 · 第二十四版
    本文件与离线 HTML 中的 style 样式表内容相同。支持手机与桌面。
    教材内置了样式，编辑此文件后，替换 HTML 中 style 标签的内容即可应用。
    第 09–10 节包含分步推导和图例，[11] 为空间模型。搜索 [09] 可直接跳转。
@@ -2348,7 +2348,7 @@ main{grid-template-columns:minmax(0,1fr) 350px}
 @media(prefers-reduced-motion:reduce){#paper17 *{scroll-behavior:auto;transition:none!important}}
 
 
-/* [12] 第二十三版 · 从地图进入模型 · 串联机械臂与空间视图 */
+/* [12] 第二十四版 · 从地图进入模型 · 串联机械臂与空间视图 */
 #interactive .hint18,#interactive .jump18,#paper17 .route18,#paper17 .near18{display:flex;align-items:center;gap:6px 9px;flex-wrap:wrap;font-size:14px;line-height:1.5;text-align:left;margin:9px 0 12px}
 #interactive .hint18>b,#paper17 .route18 strong{color:#45635e;font-size:13px}
 #interactive .hint18 button,#interactive .jump18 button,#paper17 .near18 button,#paper17 .route18 button{font-size:13px;max-width:100%;white-space:normal;height:auto;line-height:1.5;color:#125c57;border-radius:5px;padding:5px 9px;border:1px solid #aec7bd;background:#f3faf6;margin:0}
@@ -2477,7 +2477,7 @@ main{grid-template-columns:minmax(0,1fr) 350px}
 
 
 
-/* [13] 第二十三版 · 跨章连续工作台 */
+/* [13] 第二十四版 · 跨章连续工作台 */
 #paper17 .lane19{margin:14px 0 6px}
 #paper17 .lane19 header,#paper17 .next19,#paper17 .carry19{display:flex;align-items:center;gap:9px;flex-wrap:wrap;background:none;position:static;padding:0;height:auto;color:var(--coal);border:none;box-shadow:none}
 #paper17 .lane19 header>b{font:700 23px/1.4 SimSun,serif}
@@ -3018,3 +3018,214 @@ main{grid-template-columns:minmax(0,1fr) 350px}
 #study22 .note22:empty{display:none}
 #study22 .more23 button:hover{border-color:#488272}
 @media(max-width:610px){#study22 p.scope23{font-size:14px}}
+
+/* 24 · 连线推演和连续播放 */
+#pass24{--teal:#0b6659;--ink:#203634;--mut:#506760;--border:#cdd9d1;--hot:#aa442b;box-sizing:border-box;position:fixed;inset:0;margin:auto;width:min(1240px,96vw);max-width:none;max-height:96vh;max-height:96dvh;padding:0;overflow:auto;overscroll-behavior:contain;touch-action:pan-y pinch-zoom;scrollbar-gutter:stable;background:#f8f8f1;color:var(--ink);border:1px solid #c1d4ca;border-radius:12px;box-shadow:0 14px 80px #031e2538;font:16px/1.65 "Microsoft YaHei","PingFang SC",sans-serif}
+#pass24:not([open]),#pass24 [hidden]{display:none!important}
+#pass24::backdrop{background:#0c22277d}
+#pass24 *{box-sizing:border-box}
+#pass24 button,#pass24 select,#pass24 input{margin:0;font:inherit;line-height:1.45;color:inherit;min-width:0;max-width:100%;padding:7px 12px;background:#fffefa;border:1px solid #c3d3ca;border-radius:6px;box-shadow:none;min-height:36px}
+#pass24 button,#pass24 select,#pass24 summary{white-space:normal;font-size:14px;cursor:pointer;font-weight:550;touch-action:manipulation}
+#pass24 button:hover,#pass24 select:hover{border-color:#609487;background:#f0f6f1}
+#pass24 :focus-visible{outline:3px solid #4e8fc7;outline-offset:1px}
+#pass24 button.solid24,#pass24 .tab24 button[aria-pressed=true]{background:var(--teal);color:white;border-color:var(--teal)}
+#pass24 .solid24:hover{background:#084941}
+#pass24 h2,#pass24 h3,#pass24 p{margin:0;overflow-wrap:anywhere}
+#pass24 h2,#pass24 h3,#pass24 .top24 strong{font-family:"Noto Serif SC","Songti SC",SimSun,serif;font-weight:700;line-height:1.38}
+#pass24 h2{font-size:clamp(24px,2.5vw,34px)}
+#pass24 h3{font-size:21px;margin-bottom:10px}
+#pass24 p{line-height:1.82}
+#pass24 .top24,#pass24 .lead24,#pass24 .playback24,#pass24 .go24>div:last-child,#pass24 .tab24,#pass24 .pagin24{display:flex;align-items:center;gap:10px}
+#pass24 .top24{position:sticky;top:0;z-index:5;padding:calc(10px + env(safe-area-inset-top,0px)) 28px 10px;background:#f8f8f1fa;border-bottom:1px solid var(--border);color:var(--teal)}
+#pass24 .top24 strong{font-size:21px;color:var(--ink);border-left:4px solid var(--hot);padding-left:10px}
+#pass24 .top24 span{font-size:14px;color:var(--mut);margin-right:auto}
+#pass24 .pad24{padding:22px 28px calc(24px + env(safe-area-inset-bottom,0px))}
+#pass24 .lead24{justify-content:space-between;flex-wrap:wrap;padding-bottom:15px;margin-bottom:19px;border-bottom:1px solid var(--border)}
+#pass24 .eyebrow24,#pass24 .right24{color:var(--teal);font-size:14px;font-weight:bold;letter-spacing:.03em;margin-bottom:5px}
+#pass24 .right24{color:var(--hot);font-weight:500}
+#pass24 .spread24{display:grid;grid-template-columns:minmax(0,56fr) minmax(0,44fr);align-items:start;gap:clamp(20px,3vw,44px)}
+#pass24 .stage24{scroll-margin-top:70px;min-width:0}
+#pass24 .viewport24{position:relative;overflow:hidden;isolation:isolate;background:#fffefa;border:1px solid var(--border);border-radius:8px;aspect-ratio:600/340;width:100%}
+#pass24 .viewport24:before{content:"";display:block;padding-top:56.667%}
+#pass24 .shot24,#pass24 .pivot24{position:absolute;inset:0;overflow:hidden;pointer-events:none;display:flex;align-items:center;justify-content:center}
+#pass24 .shot24 svg{width:100%;max-height:100%;height:100%;display:block;overflow:hidden}
+#pass24 .pivot24{height:36px;width:36px;margin:auto;font-size:24px;color:#90512e;background:#fffefa;border:1px solid #d7dbce;border-radius:50%;top:72%;line-height:1}
+#pass24 .ticks24{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin:9px 0 12px;gap:2px}
+#pass24 .ticks24 button{min-height:32px;border:none;border-top:3px solid #c7d6cd;border-radius:0;background:transparent;color:var(--mut);padding:6px 2px;font-size:13px}
+#pass24 .ticks24 button[aria-pressed=true]{color:var(--teal);border-top-color:#147663;background:#e3f0e9;font-weight:bold}
+#pass24 input[type=range]{margin:0;padding:0;accent-color:var(--teal);min-height:30px;background:transparent;flex:1;cursor:pointer;touch-action:none;border:0}
+#pass24 .playback24 button{font-variant-numeric:tabular-nums;min-width:64px}
+#pass24 .live24{margin:12px 0 0;color:#144a48;overflow-x:auto;font-size:17px;scrollbar-width:thin;padding:4px 0;max-width:100%}
+#pass24 .equation22{width:max-content;min-width:100%;font-size:17px}
+#pass24 .katex-display{margin:0;padding:4px 0}
+#pass24 .katex{font-size:1.12em}
+#pass24 .mini22{display:inline-block;max-width:100%;overflow-x:auto;vertical-align:middle;scrollbar-width:thin}
+#pass24 .readout24{color:#2a4e48;font-size:14px;line-height:1.7;min-height:3.4em;overflow-wrap:anywhere}
+#pass24 .paired24{display:grid;grid-template-columns:1fr 1fr;gap:10px;color:#255c99;text-align:center;font-size:15px;font-weight:650}
+#pass24 .paired24 span+span{color:#a4462c}
+#pass24 .why24{border-left:3px solid #127967;padding:8px 14px 11px;background:#e8f1e9;margin-bottom:12px}
+#pass24 .why24 b,#pass24 summary{font-size:14px;color:var(--teal)}
+#pass24 .why24 p{margin-top:4px}
+#pass24 .explain24 button{display:grid;grid-template-columns:32px minmax(0,1fr);gap:6px;width:100%;text-align:left;font-weight:400;background:none;border:none;border-top:1px solid var(--border);padding:13px 10px;border-radius:0}
+#pass24 .explain24 button[aria-pressed=true]{background:#fbf0df;box-shadow:inset 3px 0 #b8552d}
+#pass24 .explain24 button:hover{background:#f4f0e2}
+#pass24 .explain24 button span{color:var(--hot);font:bold italic 19px/1.4 Georgia,serif}
+#pass24 .explain24 b{font-size:16px;color:#254d46}
+#pass24 .explain24 p{margin-top:5px;font-size:15px}
+#pass24 .tools24{margin:10px 0 0;border-top:1px solid var(--border);padding:10px 0 0}
+#pass24 .pick24,#pass24 .moreInfo24{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#pass24 .pick24{margin-top:12px}
+#pass24 .pick24 label{font-size:14px;min-width:0}
+#pass24 .pick24 select,#pass24 .pick24 input{width:100%;display:block;margin-top:3px}
+#pass24 .pick24 output{float:right;font-weight:bold;color:var(--teal)}
+#pass24 .tools24 p{font-size:13px;color:var(--mut);margin:8px 0}
+#pass24 .go24{border-block:1px solid var(--border);margin:20px 0;padding:13px 0}
+#pass24 .go24>div:last-child{flex-wrap:wrap;justify-content:flex-end}
+#pass24 .go24 button:first-child{margin-right:auto}
+#pass24 .transfer24{display:flex;flex-direction:column;gap:3px;padding:10px 14px;background:#e5efe8;margin-bottom:12px;font-size:14px;color:var(--teal)}
+#pass24 .moreInfo24{gap:30px}
+#pass24 .moreInfo24 summary{margin:12px 0 6px}
+#pass24 .extensions24:not(:empty){padding-top:20px;margin-top:16px;border-top:1px solid var(--border)}
+#pass24 .extensions24 button{margin:4px 6px 3px 0;color:var(--teal)}
+#pass24 #search24{width:min(360px,100%);padding:10px 14px;font-size:16px}
+#pass24 .tab24{flex-wrap:wrap;gap:6px}
+#pass24 .tab24 span{margin-left:auto;color:var(--mut);font-size:13px}
+#pass24 .listing24{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:19px 0}
+#pass24 button.item24{display:flex;align-items:flex-start;flex-direction:column;gap:8px;font-weight:400;text-align:left;padding:15px 16px;line-height:1.65}
+#pass24 .item24 b{font-size:16px}
+#pass24 .item24 span{color:var(--mut)}
+#pass24 .item24 small{color:var(--teal);font-size:13px}
+#pass24 .item24 em{color:var(--hot);font-style:normal}
+#pass24 .pagin24{justify-content:center}
+#interactive button.open24,#study22 button.open24,#paper17 button.open24{display:inline-flex;align-items:center;justify-content:center;min-height:32px;gap:6px;color:#075d52;background:#e8f4ee;border:1px solid #b6d7c9;cursor:pointer;padding:5px 9px;border-radius:6px;font-size:13px;font-weight:600;white-space:normal;line-height:1.45}
+#interactive button.open24:hover,#study22 button.open24:hover,#paper17 button.open24:hover{background:#d7ede3;color:#144e43;border-color:#6aa492}
+#study22 .branches24{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 15px}
+#study22 .branches24 button{flex:1 1 160px;text-align:left}
+#study22 .more23 .match24{display:grid;grid-template-rows:1fr auto;gap:3px}
+#study22 .more23 .match24>button{width:100%}
+#study22 .more23 .match24>button.open24{padding:7px 10px}
+#study22 .prompt22 button.open24{margin:10px 0 0}
+#study22 .access24{display:flex;align-items:center;justify-content:space-between;gap:10px;border-block:1px solid #cdd9d1;margin:0 0 18px;padding:10px 0;color:#4b6963;font-size:14px}
+#study22 .access24 button.open24{font-size:15px;flex-shrink:0;color:#fff;background:#125d54;border-color:#125d54;padding:8px 16px}
+#interactive .joinArrow24{align-self:center;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;padding:5px 0;border:none;background:transparent;color:#257067;font-weight:bold;cursor:pointer;font-size:12px}
+#interactive .joinArrow24 .weave10{display:block;width:96%;height:20px;min-height:0;margin:0}
+#interactive .joinArrow24:hover{color:#884223;background:#e2efe8}
+#interactive .nav10 button.open24{color:white;background:#14685e;border-color:#14685e}
+#interactive svg .hit24{pointer-events:stroke;cursor:pointer;fill:none;stroke:transparent;stroke-width:12;vector-effect:non-scaling-stroke}
+#interactive svg .hit24:hover{stroke:#1f94868a;stroke-width:6}
+#interactive .bud10 .reason24,#interactive .via10 .reason24{font:inherit;display:inline;color:#0c6259;background:none;border:0;padding:0;text-align:left;min-height:0;cursor:pointer}
+#interactive .bud10 .reason24:hover,#interactive .via10 .reason24:hover{text-decoration:underline}
+#reader .joint24{display:flex;flex-direction:column;border:1px solid #dae5e0;border-radius:8px;background:#fbfdfb;gap:5px;padding:5px}
+#reader .joint24>button{width:100%;flex:1}
+#reader .joint24>.open24{flex:0 0 auto;align-self:stretch;flex-direction:row}
+#reader .stepBridge24{margin:12px 0 0;display:flex;justify-content:space-between;align-items:center;gap:10px;color:#4d6662;font-size:14px}
+#reader .stepBridge24 button{flex-shrink:0}
+#paper17 .from24{background:#e7f2ed;display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:14px;color:#275f57;padding:9px 12px;border-radius:6px;margin-top:8px}
+#paper17 .from24 span{margin-right:auto}
+#paper17 .from24 button{white-space:normal}
+.ghost24{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;z-index:3;pointer-events:none!important;overflow:hidden;background:#fffefa}
+@media(max-width:940px){
+ #pass24 .listing24{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #pass24 .pad24{padding-inline:19px}
+}
+@media(max-width:870px){
+ #interactive .joinArrow24{flex-direction:row;gap:5px;width:auto;margin:0 auto;padding:0 9px}
+ #interactive .joinArrow24 .weave10{width:25px;height:20px;transform:rotate(90deg)}
+ #pass24{width:100%;height:100vh;height:100dvh;max-height:100vh;max-height:100dvh;max-width:none;border:none;border-radius:0;box-shadow:none}
+ #pass24 .spread24{display:flex;flex-direction:column;gap:18px}
+ #pass24 .stage24,#pass24 .lesson24{width:100%}
+ #pass24 .viewport24{max-width:620px;margin:auto}
+ #pass24 .moreInfo24{grid-template-columns:1fr;gap:18px}
+ #pass24 .top24{padding-inline:16px}
+ #pass24 .stage24{scroll-margin-top:65px}
+}
+@media(max-width:610px){
+ #pass24 .listing24{grid-template-columns:1fr}
+ #pass24 .top24{padding:calc(6px + env(safe-area-inset-top,0px)) 12px 6px;gap:6px}
+ #pass24 .top24 strong{font-size:16px;padding-left:6px}
+ #pass24 .top24 span{font-size:12px}
+ #pass24 .pad24{padding:13px 13px calc(22px + env(safe-area-inset-bottom,0px))}
+ #pass24 button,#pass24 .tab24 button{font-size:13px;padding:6px 8px}
+ #pass24 .lead24{padding:0 0 10px;margin-bottom:10px}
+ #pass24 .eyebrow24{font-size:13px}
+ #pass24 .right24{display:none}
+ #pass24 h2{font-size:21px}
+ #pass24 .equation22,#pass24 .live24{font-size:15px}
+ #pass24 .paired24{font-size:13px}
+ #pass24 .ticks24{margin:6px 0}
+ #pass24 .ticks24 button{font-size:12px}
+ #pass24 .playback24{gap:7px}
+ #pass24 .pivot24{width:24px;height:24px;font-size:18px}
+ #pass24 .live24{margin:7px 0 0}
+ #pass24 .spread24{gap:11px}
+ #pass24 .explain24 button{padding:10px 8px;grid-template-columns:26px 1fr}
+ #pass24 .explain24 p,#pass24 p{font-size:14px;line-height:1.72}
+ #pass24 .explain24 b{font-size:15px}
+ #pass24 .go24 button{width:100%}
+ #pass24 .tools24{margin-top:5px}
+ #pass24 .moreInfo24{gap:20px}
+ #study22 .access24{font-size:12px;margin-bottom:9px;padding:7px 0}
+ #study22 .access24 button.open24{font-size:13px;padding:6px 9px}
+ #study22 .branches24{display:grid;grid-template-columns:1fr 1fr}
+ #study22 .branches24 button{font-size:12px}
+ #reader .stepBridge24{font-size:13px}
+}
+@media(max-width:390px){#pass24 .top24 strong{display:none}#pass24 .tab24{gap:4px}#pass24 .tab24 button{font-size:12px;padding:6px}#interactive .nav10 button.open24{font-size:11px;padding:5px}}
+
+#pass24 .film24,#pass24 .filmnav24,#pass24 .track24{display:flex;align-items:center;gap:7px;min-width:0}
+#pass24 .film24{justify-content:space-between;gap:6px;flex-wrap:wrap;margin:0 0 10px}
+#pass24 .track24{flex:1;min-width:145px;font-size:14px;line-height:1.35;color:#0b6157}
+#pass24 .track24 b{font-weight:600}
+#pass24 .track24 small{white-space:nowrap;color:var(--mut)}
+#pass24 .filmnav24 button,#pass24 .track24 select{padding:4px 9px;min-height:33px;font-size:13px}
+#pass24 .filmnav24 button:first-child,#pass24 .filmnav24 button:last-child{min-width:34px;font-size:18px;padding:2px 6px}
+#pass24 .filmnav24 button:disabled{opacity:.4;cursor:default}
+#pass24 .filmnav24 [aria-pressed=true]{background:#deefe8;border-color:#80ae9e;color:var(--teal)}
+#pass24 .caution24{color:var(--mut);font-size:13px;margin-bottom:9px}
+#pass24 .both24{cursor:zoom-in}
+#pass24 .both24:after{content:"点图放大";position:absolute;inset:auto 0 3% 0;font-size:12px;text-align:center;color:var(--mut)}
+#pass24 .both24 .pivot24{top:60%}
+#reading .flow13 .visual13,#study22 .chart22,#paper17 .scroll17{position:relative}
+#reading .flow13 svg.ghost24,#study22 .chart22 svg.ghost24,#paper17 .scroll17 svg.ghost24{left:0!important;right:0!important;margin-inline:auto!important}
+#interactive .hit24{stroke-linecap:round}
+@media(max-width:610px){
+ #pass24 .track24{font-size:12px;min-width:120px;gap:4px}
+ #pass24 .film24{margin-bottom:6px}
+ #pass24 .filmnav24 button,#pass24 .track24 select{font-size:12px;padding:3px 6px}
+ #pass24 .filmnav24{gap:3px}
+ #pass24 .filmnav24 button:first-child,#pass24 .filmnav24 button:last-child{min-width:30px}
+ #pass24 .both24:after{font-size:11px}
+}
+
+
+#interactive .tools button.portal24{background:#f6eddc;color:#713b22;border:1px solid #dac6a4;font-weight:650;white-space:nowrap}
+#interactive .tools button.portal24:hover{background:#eddcbf}
+#interactive .tools>button{white-space:nowrap}
+@media(min-width:871px) and (max-width:1260px){#interactive .brand span{display:none}}
+@media(min-width:611px) and (max-width:960px){
+ #interactive header{flex-wrap:wrap;gap:7px;padding:7px 14px}
+ #interactive .tools{width:100%;flex:0 0 100%;gap:4px}
+ #interactive .tools .search{min-width:88px;flex:1}
+ #interactive .tools>button.border,#interactive .tools>.portal22,#interactive .tools>.resume20{font-size:12px;padding-inline:5px}
+}
+@media(max-width:610px){
+ #interactive header{padding:7px 10px;gap:6px}
+ #interactive header .brand span{font-size:11px;white-space:nowrap;padding-left:8px;letter-spacing:0}
+ #interactive .tools{display:grid;grid-template-columns:auto 1fr auto 1fr 1fr;grid-template-rows:36px 34px;gap:5px 4px;width:100%}
+ #interactive .tools>.search{min-width:0;max-width:none;width:100%;grid-row:1;grid-column:1 / 3}
+ @supports selector(:has(*)){#interactive .tools:has(.resume20[hidden])>.search{grid-column:1 / 4}}
+ #interactive .tools>.resume20:not([hidden]){grid-row:1;grid-column:3}
+ #interactive .tools>.portal22{grid-row:1;grid-column:4}
+ #interactive .tools>.portal24{grid-row:1;grid-column:5}
+ #interactive .tools>button:not([hidden]){order:0;min-width:0;min-height:33px;height:100%;font-size:12px;line-height:1.25;padding:4px 6px;letter-spacing:0}
+ #interactive .tools>.border#openExp{order:0}
+ #interactive .tools #results{width:calc(100vw - 20px)}
+}
+@media(max-width:365px){
+ #interactive header .brand span{font-size:10px}
+ #interactive .tools>button:not([hidden]){padding-inline:3px}
+ #interactive .tools .resume20::before{display:none}
+ #interactive .tools input#search{font-size:12px;padding-left:27px}
+ #interactive .tools .glass{left:6px}
+}
+@media(max-width:335px){#interactive header .brand span{display:none}}
