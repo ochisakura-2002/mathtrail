@@ -1,4 +1,4 @@
-/* 数学知识地图 · 第二十八版
+/* 数学知识地图 · 第二十九版
    本文件与离线 HTML 中的 style 样式表内容相同。支持手机与桌面。
    教材内置了样式，编辑此文件后，替换 HTML 中 style 标签的内容即可应用。
    第 09–10 节包含分步推导和图例，[11] 为空间模型。搜索 [09] 可直接跳转。
@@ -2348,7 +2348,7 @@ main{grid-template-columns:minmax(0,1fr) 350px}
 @media(prefers-reduced-motion:reduce){#paper17 *{scroll-behavior:auto;transition:none!important}}
 
 
-/* [12] 第二十八版 · 从地图进入模型 · 串联机械臂与空间视图 */
+/* [12] 第二十九版 · 从地图进入模型 · 串联机械臂与空间视图 */
 #interactive .hint18,#interactive .jump18,#paper17 .route18,#paper17 .near18{display:flex;align-items:center;gap:6px 9px;flex-wrap:wrap;font-size:14px;line-height:1.5;text-align:left;margin:9px 0 12px}
 #interactive .hint18>b,#paper17 .route18 strong{color:#45635e;font-size:13px}
 #interactive .hint18 button,#interactive .jump18 button,#paper17 .near18 button,#paper17 .route18 button{font-size:13px;max-width:100%;white-space:normal;height:auto;line-height:1.5;color:#125c57;border-radius:5px;padding:5px 9px;border:1px solid #aec7bd;background:#f3faf6;margin:0}
@@ -2477,7 +2477,7 @@ main{grid-template-columns:minmax(0,1fr) 350px}
 
 
 
-/* [13] 第二十八版 · 跨章连续工作台 */
+/* [13] 第二十九版 · 跨章连续工作台 */
 #paper17 .lane19{margin:14px 0 6px}
 #paper17 .lane19 header,#paper17 .next19,#paper17 .carry19{display:flex;align-items:center;gap:9px;flex-wrap:wrap;background:none;position:static;padding:0;height:auto;color:var(--coal);border:none;box-shadow:none}
 #paper17 .lane19 header>b{font:700 23px/1.4 SimSun,serif}
@@ -3552,3 +3552,65 @@ main{grid-template-columns:minmax(0,1fr) 350px}
  #interactive #lens28 .views28 p.nudge28{font-size:13px}
  #interactive #lens28 .slider28{padding:0 8px}
 }
+
+/* 29 · 算术实验室 */
+#interactive #lens29{--deep29:#0c5360;--warm29:#a14719;--line29:#cedfdf;background:#f4f9f8;border:1px solid var(--line29);padding:16px 18px 12px;border-radius:13px;margin:12px 0 22px;color:#142f41;min-width:0}
+#lens29[hidden]{display:none!important}
+#lens29 header,#lens29 .rail29,#lens29 .steps29,#lens29 .knob29,#lens29 .title29,#lens29 .act29{display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+#lens29 header{gap:10px}
+#lens29 header b{color:#0e4752;font-size:19px}
+#lens29 header span{font-size:13px;color:#446270}
+#interactive #lens29 button{line-height:1.4;font-size:14px;font-weight:600;min-height:36px;padding:7px 10px;white-space:normal;border-radius:7px;cursor:pointer;border:1px solid var(--line29);color:#244a5b;background:#fff;margin:0}
+#interactive #lens29 button[data-reset29]{margin-left:auto;padding:3px 0;color:#326574;background:none;border:0;font-size:13px}
+#lens29 .rail29{margin:6px 0 13px}
+#interactive #lens29 button[data-run29]{flex:auto}
+#interactive #lens29 button:hover{border-color:#58768b}
+#interactive #lens29 :is(button[data-run29][aria-pressed=true],button[data-next29]){color:white;background:var(--deep29);border-color:var(--deep29)}
+#interactive #lens29 h3{margin:7px 0 5px;font-size:21px;font-weight:700;color:#173946;line-height:1.5}
+#lens29 .knob29{display:grid;grid-template-columns:auto minmax(55px,1fr) auto;gap:10px;padding:4px 0 9px}
+#lens29 output{display:block;color:#0b575c;font:italic bold 21px Georgia,serif;min-width:83px}
+#lens29 input[type=range]{width:100%;min-width:0;height:36px;accent-color:#00766d;touch-action:pan-y;padding:0;margin:0}
+#lens29 .knob29 div{display:flex;gap:3px}
+#interactive #lens29 :is(button[data-set29],button[data-st29]){min-height:32px;padding:6px 9px;font-size:13px}
+#interactive #lens29 button[data-st29][aria-pressed=true]{background:#fef2e6;border-color:#cd926e;color:#9d3b05}
+#lens29 .steps29{padding-bottom:10px}
+#lens29 .panes29,#lens29 .inner29{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+#lens29 .inner29{grid-template-columns:minmax(0,1.37fr) minmax(0,1fr);align-items:center;gap:15px}
+#lens29 .view29{min-width:0;background:white;padding:9px 13px 11px;border:1px solid var(--line29);border-radius:9px}
+#lens29 .title29{justify-content:space-between;padding-bottom:4px;border-bottom:1px solid #e6eeee;margin:0 0 5px}
+#interactive #lens29 button[data-send29]{color:#0e606a;border:none;background:#e9f4f4;font-size:13px;min-height:34px}
+#lens29 .print29 svg{width:100%;max-width:494px;display:block;margin:auto;stroke-linecap:round;stroke-linejoin:round}
+#interactive #lens29 .eq29{width:100%;max-width:100%;font-size:15px;color:#192d40;overflow-x:auto;scrollbar-width:thin}
+#lens29 .katex-display{margin:7px 0}
+#lens29 .two29{grid-template-columns:repeat(2,minmax(0,1fr))}
+#lens29 .two29 .inner29{grid-template-columns:minmax(0,1fr);gap:2px}
+#interactive #lens29 p{font-size:14px;line-height:1.75;margin:5px 0 8px;color:#243e4a}
+#interactive #lens29 .ins29{color:#865132;border-left:3px solid #cf9974;padding-left:10px;font-size:14px;line-height:1.7}
+#lens29 .act29{justify-content:space-between;margin:10px 0 0}
+#lens29 details{margin-top:10px;color:#36616b;font-size:14px;line-height:1.6}
+#lens29 summary{cursor:pointer}
+#lens29 .ex29 small{color:#145f68}
+#interactive #reading .way29{margin:7px 0 12px;display:block;border-radius:6px;background:#edf6f4;color:#0d555b;border:1px solid #c6e3db;padding:9px 14px;font-weight:600;text-align:left;font-size:14px;cursor:pointer}
+@media(max-width:760px){
+ #interactive #lens29{padding:7px 8px 9px}
+ #interactive #lens29 button{padding:5px 7px;font-size:13px}
+ #interactive #lens29 :is(button[data-set29],button[data-st29]){padding:5px 6px;font-size:12px;min-height:34px}
+ #lens29 header b{font-size:16px}
+ #lens29 header span{font-size:12px}
+ #lens29 .rail29,#lens29 .steps29{gap:4px;margin-bottom:2px}
+ #lens29 .steps29{overflow-x:auto;flex-wrap:nowrap;padding:0 0 6px;scrollbar-width:thin}
+ #lens29 .steps29 button{flex:none}
+ #interactive #lens29 h3{font-size:17px;margin:9px 0 4px}
+ #lens29 .knob29{padding:1px 0 3px;gap:5px}
+ #lens29 output{font-size:17px;min-width:57px}
+ #lens29 .two29,#lens29 .inner29{grid-template-columns:minmax(0,1fr);gap:3px}
+ #lens29 .view29{padding:5px 7px 8px}
+ #interactive #lens29 .eq29{font-size:13px}
+ #interactive #lens29 .ins29,#interactive #lens29 p{font-size:13px;line-height:1.6}
+ #lens29 .two29 .view29:first-child .ex29{display:none}
+}
+
+#lens29 .compare29{border-left:3px solid #04766b;margin:5px 0 10px;padding:4px 9px;color:#114a4a;font-size:14px;line-height:1.65;background:#e5f3ef}
+#lens29 .compare29[hidden]{display:none}
+#interactive #lens29 header{background:transparent;position:static;min-height:0;height:auto;padding:0 0 4px;border:none;box-shadow:none}
+@media(max-width:480px){#lens29 .compare29{font-size:13px}#interactive #lens29 .rail29 button{font-size:12px}}
