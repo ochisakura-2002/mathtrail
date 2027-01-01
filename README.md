@@ -4,19 +4,40 @@
 
 从数数、运算和作图，到分析、代数、几何、计算机与机器人学。沿着图里的连线找到前置知识，用同一个可调模型检验新的想法。
 
-**第 29 版**包含 528 章、1,969 节和 9,690 个图解步骤。每一节都能进入至少一个连续工作台。322 个工作台共设 1,603 个阶段，同一幅图可以在几条路线里承担不同的任务。
+**第 30 版**包含 568 章、2,089 节和 10,170 个图解步骤。每一节都能进入至少一个连续工作台。332 个工作台共设 1,723 个阶段，同一幅图可以在几条路线里承担不同的任务。
+
+## 概率、统计与生成模型
+
+[进入概率实验室](https://ochisakura-2002.github.io/mathtrail/?v=30#probability)　新增第 529–568 章，共 120 节、10 个连续工作台。点「固定这一站」，再点另一个站名，就能在两幅图中对照同一个量。点图上的「带入」可继续推演。点「沿用」把主参数交给另一组实验。各组的参数和站点保存在本机，可以分别复位。
+
+**先试 12 次里成功 9 次。** 在[估计与检验](https://ochisakura-2002.github.io/mathtrail/?v=30#probability-6)中固定「似然」，切换到「右尾检验」。成功率的最大似然估计是 0.75。若每次独立且成功率为一半，至少成功九次的概率只有 299/4096，约为 0.073。再切到「预测」，采用 Beta(2,2) 先验后，下一次的成功概率是 11/16。三个数字来自同一份样本，各自回答不同的问题。
+
+| 联动实验 | 可以做的比较 | 对应章节 |
+| --- | --- | --- |
+| [观测与条件](https://ochisakura-2002.github.io/mathtrail/?v=30#probability-1) | 保持两个边缘分布公平，改变中间配对，观察协方差与互信息何时归零。 | [测度论概率、推前与概率核](https://ochisakura-2002.github.io/mathtrail/#c529) |
+| [链与信道](https://ochisakura-2002.github.io/mathtrail/?v=30#probability-2) | 固定翻转概率，比较两次离散转移与泊松钟。把同一数值当作失真预算，比较容量和压缩下界。 | [随机过程](https://ochisakura-2002.github.io/mathtrail/#c541)、[信息论](https://ochisakura-2002.github.io/mathtrail/#c561) |
+| [游走与鞅](https://ochisakura-2002.github.io/mathtrail/?v=30#probability-3) | 换一条样本路径，分清单次实现与总体分布。均值实验最长 64 步，鞅实验读取同一条路的前 16 步。 | [极限定理](https://ochisakura-2002.github.io/mathtrail/#c533)、[离散鞅](https://ochisakura-2002.github.io/mathtrail/#c537) |
+| [布朗与积分](https://ochisakura-2002.github.io/mathtrail/?v=30#probability-4) | 对同一份高斯增量逐层细分。每一层都能直接检验右和减左和等于平方增量和。 | [布朗运动与伊藤积分](https://ochisakura-2002.github.io/mathtrail/#c545) |
+| [随机方程](https://ochisakura-2002.github.io/mathtrail/?v=30#probability-5) | 对比一条轨迹的误差、全体轨迹的均值偏差和密度演化。 | [随机微分方程与前后向方程](https://ochisakura-2002.github.io/mathtrail/#c549) |
+| [估计与检验](https://ochisakura-2002.github.io/mathtrail/?v=30#probability-6) | 把成功次数调到 0、9 或 12，比较似然峰、单侧尾概率和预测概率。 | [充分性、信息界与精确检验](https://ochisakura-2002.github.io/mathtrail/#c553) |
+| [后验与近似](https://ochisakura-2002.github.io/mathtrail/?v=30#probability-7) | 以精确后验作参照，观察吉布斯链的稳态、有效样本量和均值场近似。 | [贝叶斯决策与推断](https://ochisakura-2002.github.io/mathtrail/#c557) |
+| [几何与生成](https://ochisakura-2002.github.io/mathtrail/?v=30#probability-8) | 将下一位成功概率映上费舍尔圆。改动加噪时间和观测位置，比较密度得分与两种逆向流。 | [信息几何、自然梯度与反向扩散](https://ochisakura-2002.github.io/mathtrail/#c565) |
+
+可以沿[从格点到高斯过程](https://ochisakura-2002.github.io/mathtrail/#edge535-536)、[从有限和到随机积分](https://ochisakura-2002.github.io/mathtrail/#edge539-547)或[从计数到生成](https://ochisakura-2002.github.io/mathtrail/#edge565-566)逐段连播。布朗路径是固定种子的离散模拟，网格细化不保证每一步的误差都减小。最后两章选择一维高斯混合，利用已知密度计算真实得分。反向随机方程与确定性概率流在相应假设下有相同的单时刻分布，单条轨迹可以不同。
+
+延伸阅读包括[牛津概率核讲义](https://people.maths.ox.ac.uk/obloj/l1.pdf#page=5)、[MIT 高级随机过程](https://ocw.mit.edu/courses/15-070j-advanced-stochastic-processes-fall-2013/resources/lecture-notes/)、[伯克利 Stat 210A](https://stat210a.berkeley.edu/fall-2025/reader/bayes-estimation.html)、[MIT 信息论](https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/pages/lecture-notes/)、[Nielsen 的信息几何导论](https://www.mdpi.com/1099-4300/22/10/1100)及 [Song 等人的得分生成模型](https://arxiv.org/abs/2011.13456)。
 
 ## 数论与算术几何
 
-[打开算术实验室](https://ochisakura-2002.github.io/mathtrail/?v=29#arithmetic)。第 497 至 528 章共八组课程，每组十二节。先试下面的五个问题。选一站，点「固定这一站」，再选另一站。拖动滑块，两张图、公式和比较结果会一起变化。选择「带入」可以沿同一条路线继续推演。每组在本机分别记住参数、当前站和固定站，点「恢复本组」即可从头开始。
+[打开算术实验室](https://ochisakura-2002.github.io/mathtrail/?v=30#arithmetic)。第 497 至 528 章共八组课程，每组十二节。先试下面的五个问题。选一站，点「固定这一站」，再选另一站。拖动滑块，两张图、公式和比较结果会一起变化。选择「带入」可以沿同一条路线继续推演。每组在本机分别记住参数、当前站和固定站，点「恢复本组」即可从头开始。
 
 | 从这里动手 | 先做一次比较 | 再回到定义 |
 | --- | --- | --- |
-| [圆上的整数点](https://ochisakura-2002.github.io/mathtrail/?v=29#arithmetic-4) | 取 n = 65，把「格点」和「θ 级数」放在一起。换成 9，哪些坐标交换后会重复？ | [第 525–528 章](https://ochisakura-2002.github.io/mathtrail/#c525)把约数和、两平方和、θ 展开和戴德金 ζ 函数接起来。 |
-| [分裂与分歧](https://ochisakura-2002.github.io/mathtrail/?v=29#arithmetic-1) | 把 5 换成 3，再换成 2。为什么模 2 的重根不能一直提升？ | 从[整基与判别式](https://ochisakura-2002.github.io/mathtrail/#c501)走到[p 进整数与亨泽尔引理](https://ochisakura-2002.github.io/mathtrail/#c505)，再对照[弗罗贝尼乌斯作用](https://ochisakura-2002.github.io/mathtrail/#s518-2-lab)。 |
-| [曲线与周期](https://ochisakura-2002.github.io/mathtrail/?v=29#arithmetic-2) | 让 λ 从 0.2 变到 0.8，比较周期比和 j 不变量。继续移到 1，会少掉什么条件？ | 从[三次曲线的光滑性](https://ochisakura-2002.github.io/mathtrail/#c509)到[复环面与模群换基](https://ochisakura-2002.github.io/mathtrail/#edge511-513)，再到尖点与模形式。 |
-| [系数与表示](https://ochisakura-2002.github.io/mathtrail/?v=29#arithmetic-3) | 取 p = 3，对照「伽罗瓦迹」和「佐武参数」。两点的横坐标之和，为什么等于柱高？ | 由[模判别式与赫克作用](https://ochisakura-2002.github.io/mathtrail/#c515)读到[相容表示](https://ochisakura-2002.github.io/mathtrail/#c520)。沿[局部参数与模性](https://ochisakura-2002.github.io/mathtrail/#edge522-523)走向对称平方与朗兰兹函子性。 |
-| [求和与极限](https://ochisakura-2002.github.io/mathtrail/?v=29#arithmetic-5) | 在相邻整数间改变截断。只数素数和把素数幂也计入，差额何时增加？ | [从分部求和开始连播](https://ochisakura-2002.github.io/mathtrail/#edge497-498)，沿 ζ 函数的极点和无零点边界读到素数定理。 |
+| [圆上的整数点](https://ochisakura-2002.github.io/mathtrail/?v=30#arithmetic-4) | 取 n = 65，把「格点」和「θ 级数」放在一起。换成 9，哪些坐标交换后会重复？ | [第 525–528 章](https://ochisakura-2002.github.io/mathtrail/#c525)把约数和、两平方和、θ 展开和戴德金 ζ 函数接起来。 |
+| [分裂与分歧](https://ochisakura-2002.github.io/mathtrail/?v=30#arithmetic-1) | 把 5 换成 3，再换成 2。为什么模 2 的重根不能一直提升？ | 从[整基与判别式](https://ochisakura-2002.github.io/mathtrail/#c501)走到[p 进整数与亨泽尔引理](https://ochisakura-2002.github.io/mathtrail/#c505)，再对照[弗罗贝尼乌斯作用](https://ochisakura-2002.github.io/mathtrail/#s518-2-lab)。 |
+| [曲线与周期](https://ochisakura-2002.github.io/mathtrail/?v=30#arithmetic-2) | 让 λ 从 0.2 变到 0.8，比较周期比和 j 不变量。继续移到 1，会少掉什么条件？ | 从[三次曲线的光滑性](https://ochisakura-2002.github.io/mathtrail/#c509)到[复环面与模群换基](https://ochisakura-2002.github.io/mathtrail/#edge511-513)，再到尖点与模形式。 |
+| [系数与表示](https://ochisakura-2002.github.io/mathtrail/?v=30#arithmetic-3) | 取 p = 3，对照「伽罗瓦迹」和「佐武参数」。两点的横坐标之和，为什么等于柱高？ | 由[模判别式与赫克作用](https://ochisakura-2002.github.io/mathtrail/#c515)读到[相容表示](https://ochisakura-2002.github.io/mathtrail/#c520)。沿[局部参数与模性](https://ochisakura-2002.github.io/mathtrail/#edge522-523)走向对称平方与朗兰兹函子性。 |
+| [求和与极限](https://ochisakura-2002.github.io/mathtrail/?v=30#arithmetic-5) | 在相邻整数间改变截断。只数素数和把素数幂也计入，差额何时增加？ | [从分部求和开始连播](https://ochisakura-2002.github.io/mathtrail/#edge497-498)，沿 ζ 函数的极点和无零点边界读到素数定理。 |
 
 **为什么 16 个格点只对应 4 个理想？** 当 n = 65，正数分解有 1² + 8² 和 4² + 7²。交换坐标并改变符号，各给出八个点。把点看作高斯整数，同乘一个单位相当于旋转四分之一圈的整数倍。每四个生成元给出同一理想。回到第一站，约数 1、5、13、65 在模四特征下全取 +1，正好也得到 4。
 
@@ -26,7 +47,7 @@
 
 ## 代数与拓扑
 
-[同一个 n，七种读法](https://ochisakura-2002.github.io/mathtrail/?v=29#algebra)　先拖动整数 n，再切换分支。点「带入工作台」把当前值交给这条路线。往下翻能看到七组课程，每组四章、十二节。展开「先修与跨分支联系」可以并排查看两个章节的图解。
+[同一个 n，七种读法](https://ochisakura-2002.github.io/mathtrail/?v=30#algebra)　先拖动整数 n，再切换分支。点「带入工作台」把当前值交给这条路线。往下翻能看到七组课程，每组四章、十二节。展开「先修与跨分支联系」可以并排查看两个章节的图解。
 
 | 章节 | 研究问题 | 从这里动手 |
 | --- | --- | --- |
@@ -46,7 +67,7 @@
 
 ## 泛函分析、微分流形与几何分析
 
-[打开六组进阶专题](https://ochisakura-2002.github.io/mathtrail/?v=29#graduate)。第 445 至 468 章新增 72 节。可先看每章的引入问题，跟着图解调整参数，再读定义、检验条件，最后用章末研究把几步推理串起来。
+[打开六组进阶专题](https://ochisakura-2002.github.io/mathtrail/?v=30#graduate)。第 445 至 468 章新增 72 节。可先看每章的引入问题，跟着图解调整参数，再读定义、检验条件，最后用章末研究把几步推理串起来。
 
 | 方向 | 先动手试一试 | 接着追问 |
 | --- | --- | --- |
@@ -64,7 +85,7 @@
 
 第 25 版深入讨论了 46 节。第 26 版为其余 1,671 节逐节补上条件说明和反例、边界或对照情形。读完例子，先看数学表达式中的限制，再想一想删去哪一条会改变结论，最后展开「换个条件，结论还成立吗？」核对。558 节补写了公式，其他小节结合原有公式解释。点「TeX」可取用公式源码。章首「数学表述」里的「逐节练习」也能核对这些内容。
 
-184 个可调模型关联 252 章中的 612 节。可以从下面几组实验开始。
+224 个可调模型关联 292 章中的 732 节。可以从下面几组实验开始。
 
 - [13.5　只知道等距，能确定中点吗？](https://ochisakura-2002.github.io/mathtrail/#s13-5)　把 P 拖离线段，看看等距条件还剩下哪些可能的位置。再点 16.6 去读垂直平分线。
 - [45.7　两端异号，一定有零点吗？](https://ochisakura-2002.github.io/mathtrail/#s45-7-lab)　让曲线在原点断开，留意实点与空圈各自代表什么。
@@ -78,7 +99,7 @@
 
 [打开第 45 章「极限与连续」](https://ochisakura-2002.github.io/mathtrail/#c45)。先看调焦的问题，试着将「从哪一次起」「此后每一次」写成符号。在误差带下方改变起点 N，看看第 20 项刚好压线时，为什么要从第 21 项算起。
 
-每章在导读后选一个核心概念，依次给出例子、符号对应、数学表述、公式解读和一道反向检验题。528 章共有 1,666 组对应关系。点「写符号」或「读符号」可以遮住一侧，再逐项揭晓。点「逐节练习」可以调出全书 1,969 节的例子和数学表述，随时回到对应图解。
+每章在导读后选一个核心概念，依次给出例子、符号对应、数学表述、公式解读和一道反向检验题。568 章共有 1,826 组对应关系。点「写符号」或「读符号」可以遮住一侧，再逐项揭晓。点「逐节练习」可以调出全书 2,089 节的例子和数学表述，随时回到对应图解。
 
 第 38、44、45、46、48、50、361 章共 46 节还配有进一步的定义、论证或反例。可以沿着[量词与否定](https://ochisakura-2002.github.io/mathtrail/#c38-math)、[上确界](https://ochisakura-2002.github.io/mathtrail/#c44-math)、[数列收敛](https://ochisakura-2002.github.io/mathtrail/#c45-math)、[逐点与一致收敛](https://ochisakura-2002.github.io/mathtrail/#c361-math)这条线，比较定义中选取对象的次序。
 
@@ -92,7 +113,7 @@
 - [从末端位置到瞬时速度](https://ochisakura-2002.github.io/mathtrail/#edge133-134)　让机械臂的两个关节轮流试转。把两支速度箭头移到同一起点，观察伸直时它们围出的面积怎样缩到零。
 - [从复数旋转到欧拉公式](https://ochisakura-2002.github.io/mathtrail/#B32-B33)　在「调整起点参数」里改变转角。把一次旋转拆成许多切线小步，看方向误差和长度误差如何变化。
 
-目录收录 1,932 条连线，其中章节关系 1,657 条、跨学科联系 184 条、分支实验联系 91 条。**精选**里的 66 条有连续演示，部分共用同一个数学模型。其他连线用两端图解并排对照。章间推演按连线说明推荐小节，可自行更换。每章都配有引入问题，不同来路可以借同一个例子理解下一章。正文里还可以逐对比较同章相邻的两个小节。
+目录收录 2,118 条连线，其中章节关系 1,801 条、跨学科联系 226 条、分支实验联系 91 条。**精选**里的 66 条有连续演示，部分共用同一个数学模型。其他连线用两端图解并排对照。章间推演按连线说明推荐小节，可自行更换。每章都配有引入问题，不同来路可以借同一个例子理解下一章。正文里还可以逐对比较同章相邻的两个小节。
 
 有连播路线时，用「‹」「›」回看或前进。也可以暂停、变速、拖动时间轴，或点任一阶段查看图与公式。章节演示用固定算例，分支实验可以临时调参。15 条连线支持把换算过的参数带到下一实验。预览不会改写原实验，选择带入后还能撤销。
 

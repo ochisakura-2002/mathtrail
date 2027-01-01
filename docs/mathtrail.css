@@ -1,4 +1,4 @@
-/* 数学知识地图 · 第二十九版
+/* 数学知识地图 · 第三十版
    本文件与离线 HTML 中的 style 样式表内容相同。支持手机与桌面。
    教材内置了样式，编辑此文件后，替换 HTML 中 style 标签的内容即可应用。
    第 09–10 节包含分步推导和图例，[11] 为空间模型。搜索 [09] 可直接跳转。
@@ -2348,7 +2348,7 @@ main{grid-template-columns:minmax(0,1fr) 350px}
 @media(prefers-reduced-motion:reduce){#paper17 *{scroll-behavior:auto;transition:none!important}}
 
 
-/* [12] 第二十九版 · 从地图进入模型 · 串联机械臂与空间视图 */
+/* [12] 第三十版 · 从地图进入模型 · 串联机械臂与空间视图 */
 #interactive .hint18,#interactive .jump18,#paper17 .route18,#paper17 .near18{display:flex;align-items:center;gap:6px 9px;flex-wrap:wrap;font-size:14px;line-height:1.5;text-align:left;margin:9px 0 12px}
 #interactive .hint18>b,#paper17 .route18 strong{color:#45635e;font-size:13px}
 #interactive .hint18 button,#interactive .jump18 button,#paper17 .near18 button,#paper17 .route18 button{font-size:13px;max-width:100%;white-space:normal;height:auto;line-height:1.5;color:#125c57;border-radius:5px;padding:5px 9px;border:1px solid #aec7bd;background:#f3faf6;margin:0}
@@ -2477,7 +2477,7 @@ main{grid-template-columns:minmax(0,1fr) 350px}
 
 
 
-/* [13] 第二十九版 · 跨章连续工作台 */
+/* [13] 第三十版 · 跨章连续工作台 */
 #paper17 .lane19{margin:14px 0 6px}
 #paper17 .lane19 header,#paper17 .next19,#paper17 .carry19{display:flex;align-items:center;gap:9px;flex-wrap:wrap;background:none;position:static;padding:0;height:auto;color:var(--coal);border:none;box-shadow:none}
 #paper17 .lane19 header>b{font:700 23px/1.4 SimSun,serif}
@@ -3614,3 +3614,87 @@ main{grid-template-columns:minmax(0,1fr) 350px}
 #lens29 .compare29[hidden]{display:none}
 #interactive #lens29 header{background:transparent;position:static;min-height:0;height:auto;padding:0 0 4px;border:none;box-shadow:none}
 @media(max-width:480px){#lens29 .compare29{font-size:13px}#interactive #lens29 .rail29 button{font-size:12px}}
+
+/* 30 · 概率实验室 */
+#interactive #lens30{--deep30:#0c5360;--warm30:#a14719;--line30:#cedfdf;background:#f4f9f8;border:1px solid var(--line30);padding:16px 18px 12px;border-radius:13px;margin:12px 0 22px;color:#142f41;min-width:0}
+#lens30[hidden]{display:none!important}
+#lens30 header,#lens30 .rail30,#lens30 .steps30,#lens30 .knob30,#lens30 .title30,#lens30 .act30{display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+#lens30 header{gap:10px}
+#lens30 header b{color:#0e4752;font-size:19px}
+#lens30 header span{font-size:13px;color:#446270}
+#interactive #lens30 button{line-height:1.4;font-size:14px;font-weight:600;min-height:36px;padding:7px 10px;white-space:normal;border-radius:7px;cursor:pointer;border:1px solid var(--line30);color:#244a5b;background:#fff;margin:0}
+#interactive #lens30 button[data-reset30]{margin-left:auto;padding:3px 0;color:#326574;background:none;border:0;font-size:13px}
+#lens30 .rail30{margin:6px 0 13px}
+#interactive #lens30 button[data-run30]{flex:auto}
+#interactive #lens30 button:hover{border-color:#58768b}
+#interactive #lens30 :is(button[data-run30][aria-pressed=true],button[data-next30]){color:white;background:var(--deep30);border-color:var(--deep30)}
+#interactive #lens30 h3{margin:7px 0 5px;font-size:21px;font-weight:700;color:#173946;line-height:1.5}
+#lens30 .knob30{display:grid;grid-template-columns:auto minmax(55px,1fr) auto;gap:10px;padding:4px 0 9px}
+#lens30 output{display:block;color:#0b575c;font:italic bold 21px Georgia,serif;min-width:83px}
+#lens30 input[type=range]{width:100%;min-width:0;height:36px;accent-color:#00766d;touch-action:pan-y;padding:0;margin:0}
+#lens30 .knob30 div{display:flex;gap:3px}
+#interactive #lens30 :is(button[data-set30],button[data-st30]){min-height:32px;padding:6px 9px;font-size:13px}
+#interactive #lens30 button[data-st30][aria-pressed=true]{background:#fef2e6;border-color:#cd926e;color:#9d3b05}
+#lens30 .steps30{padding-bottom:10px}
+#lens30 .panes30,#lens30 .inner30{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+#lens30 .inner30{grid-template-columns:minmax(0,1.37fr) minmax(0,1fr);align-items:center;gap:15px}
+#lens30 .view30{min-width:0;background:white;padding:9px 13px 11px;border:1px solid var(--line30);border-radius:9px}
+#lens30 .title30{justify-content:space-between;padding-bottom:4px;border-bottom:1px solid #e6eeee;margin:0 0 5px}
+#interactive #lens30 button[data-send30]{color:#0e606a;border:none;background:#e9f4f4;font-size:13px;min-height:34px}
+#lens30 .print30 svg{width:100%;max-width:494px;display:block;margin:auto;stroke-linecap:round;stroke-linejoin:round}
+#interactive #lens30 .eq30{width:100%;max-width:100%;font-size:15px;color:#192d40;overflow-x:auto;scrollbar-width:thin}
+#lens30 .katex-display{margin:7px 0}
+#lens30 .two30{grid-template-columns:repeat(2,minmax(0,1fr))}
+#lens30 .two30 .inner30{grid-template-columns:minmax(0,1fr);gap:2px}
+#interactive #lens30 p{font-size:14px;line-height:1.75;margin:5px 0 8px;color:#243e4a}
+#interactive #lens30 .ins30{color:#865132;border-left:3px solid #cf9974;padding-left:10px;font-size:14px;line-height:1.7}
+#lens30 .act30{justify-content:space-between;margin:10px 0 0}
+#lens30 details{margin-top:10px;color:#36616b;font-size:14px;line-height:1.6}
+#lens30 summary{cursor:pointer}
+#lens30 .ex30 small{color:#145f68}
+#interactive #reading .way30{margin:7px 0 12px;display:block;border-radius:6px;background:#edf6f4;color:#0d555b;border:1px solid #c6e3db;padding:9px 14px;font-weight:600;text-align:left;font-size:14px;cursor:pointer}
+@media(max-width:760px){
+ #interactive #lens30{padding:7px 8px 9px}
+ #interactive #lens30 button{padding:5px 7px;font-size:13px}
+ #interactive #lens30 :is(button[data-set30],button[data-st30]){padding:5px 6px;font-size:12px;min-height:34px}
+ #lens30 header b{font-size:16px}
+ #lens30 header span{font-size:12px}
+ #lens30 .rail30,#lens30 .steps30{gap:4px;margin-bottom:2px}
+ #lens30 .steps30{overflow-x:auto;flex-wrap:nowrap;padding:0 0 6px;scrollbar-width:thin}
+ #lens30 .steps30 button{flex:none}
+ #interactive #lens30 h3{font-size:17px;margin:9px 0 4px}
+ #lens30 .knob30{padding:1px 0 3px;gap:5px}
+ #lens30 output{font-size:17px;min-width:57px}
+ #lens30 .two30,#lens30 .inner30{grid-template-columns:minmax(0,1fr);gap:3px}
+ #lens30 .view30{padding:5px 7px 8px}
+ #interactive #lens30 .eq30{font-size:13px}
+ #interactive #lens30 .ins30,#interactive #lens30 p{font-size:13px;line-height:1.6}
+ #lens30 .two30 .view30:first-child .ex30{display:none}
+}
+
+#lens30 .compare30{border-left:3px solid #04766b;margin:5px 0 10px;padding:4px 9px;color:#114a4a;font-size:14px;line-height:1.65;background:#e5f3ef}
+#lens30 .compare30[hidden]{display:none}
+#interactive #lens30 header{background:transparent;position:static;min-height:0;height:auto;padding:0 0 4px;border:none;box-shadow:none}
+@media(max-width:480px){#lens30 .compare30{font-size:13px}#interactive #lens30 .rail30 button{font-size:12px}}
+#interactive #lens30 .rail30{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+#interactive #lens30 .extra30{display:flex;gap:7px;align-items:center;justify-content:flex-end;font-size:13px;color:#245271;flex-wrap:wrap}
+#interactive #lens30 .extra30:not(:empty){padding:0 0 9px}
+#lens30 .extra30 label{display:grid;grid-template-columns:auto minmax(70px,1fr) 42px;gap:6px;align-items:center;flex:1 1 255px}
+#lens30 .extra30 label b{text-align:right;font-variant-numeric:tabular-nums}
+#interactive #lens30 button[data-path30]{min-height:32px;padding:4px 10px}
+#lens30 .print30,#lens30 .ex30{min-width:0}
+#interactive #lens30 .compare30{background:#e6f0f7;color:#143d57;border-left:3px solid #306990;line-height:1.55;padding:7px 10px}
+#interactive #lens30{--deep30:#204e75;background:#f4f8fb}
+#interactive #lens30 .rail30 [aria-pressed=true]{background:#204e75}
+#interactive #lens30 h3{font-size:20px}
+#interactive #lens30 .knob30{grid-template-columns:auto minmax(40px,1fr) auto}
+@media(max-width:630px){#interactive #lens30 h3{font-size:17px}#interactive #lens30 .rail30{grid-template-columns:repeat(4,minmax(0,1fr));gap:3px}#interactive #lens30 .rail30 button{padding:5px 1px;line-height:1.3;min-height:40px;text-wrap:balance}#interactive #lens30 .knob30{gap:3px}#interactive #lens30 .knob30 div{gap:3px}#interactive #lens30 button[data-set30]{padding:4px 5px;min-width:25px}#interactive #lens30 .compare30{font-size:13px}#interactive #lens30 header{gap:6px}}
+@media(max-width:422px){#interactive #lens30 .rail30{grid-template-columns:repeat(2,minmax(0,1fr))}#interactive #lens30 .rail30 button{min-height:32px}#interactive #lens30 .rail30{margin-bottom:6px}}
+#interactive #lens30 .jump30{display:inline-flex;align-items:center;gap:5px;flex-wrap:wrap}
+#interactive #lens30 .jump30 button[data-read9]{font-size:13px;font-weight:550;padding:4px 7px;color:#244a5b;min-height:34px}
+#interactive #lens30 .carry30{display:flex;flex-wrap:wrap;gap:5px;justify-content:flex-end}
+#interactive #lens30 .carry30:not(:empty){padding-top:10px;margin-top:10px;border-top:1px solid #d7e5ee}
+#interactive #lens30 .carry30 button{background:transparent;color:#1c517a;border-color:transparent;font-size:13px;padding:4px 6px;min-height:32px}
+#interactive #lens30 .carry30 button:hover{background:#dde9f3}
+#interactive #lens30 .title30{flex-wrap:wrap}
+@media(max-width:375px){#interactive #lens30 .jump30 button[data-read9],#interactive #lens30 .jump30 button[data-send30]{font-size:12px;padding:4px 5px}}
